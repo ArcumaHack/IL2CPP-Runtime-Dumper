@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <Button
+        android:id="@+id/btnLaunchOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Launch floating overlay (use this over the game)" />
+
+    <Button
+        android:id="@+id/btnStartDaemon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Start root daemon" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Spinner
+            android:id="@+id/processSpinner"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1" />
+
+        <Button
+            android:id="@+id/btnRefreshProcesses"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2. Refresh" />
+
+        <Button
+            android:id="@+id/btnAttach"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3. Attach" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/classNameInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Full class name, e.g. PlayerController" />
+
+        <Button
+            android:id="@+id/btnFindClass"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4. Find class" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnGetMethods"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="5. List methods of last found class" />
+
+    <Button
+        android:id="@+id/btnDumpClass"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="6. Dump Class (C# dump.cs format)" />
+
+    <Button
+        android:id="@+id/btnDebugInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Debug info (why is FindClass not finding anything?)" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/captureOffsetInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Hex file offset (encrypted metadata builds only)" />
+
+        <Button
+            android:id="@+id/btnCaptureStrings"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Capture strings" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <TextView
+            android:id="@+id/outputText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:textSize="12sp"
+            android:textIsSelectable="true" />
+    </ScrollView>
+
+</LinearLayout>

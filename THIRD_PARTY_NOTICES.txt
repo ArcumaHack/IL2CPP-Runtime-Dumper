@@ -1,0 +1,46 @@
+Third-party notices for the GGNative source bundle
+
+Dear ImGui 1.88
+Copyright (c) 2014-2022 Omar Cornut
+License: MIT
+
+stb_rect_pack, stb_textedit, stb_truetype
+Copyright (c) 2017 Sean Barrett
+License: MIT or public domain (the MIT option is used here).
+
+ProggyClean font
+Copyright (c) 2004, 2005 Tristan Grimmer
+License: MIT
+
+OpenGL Registry header embedded in imgui_impl_opengl3_loader.h
+Copyright 2013-2020 The Khronos Group Inc.
+License: MIT
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+gl3w_stripped loader
+Released into the public domain by its authors. See
+https://github.com/dearimgui/gl3w_stripped
+
+Roboto Regular font
+Copyright 2012, 2013 The Roboto Authors
+License: Apache License, Version 2.0
+https://www.apache.org/licenses/LICENSE-2.0

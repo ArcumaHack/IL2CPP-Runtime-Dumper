@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    
+
+
+
+    <dimen name="overlay_panel_width">440dp</dimen>
+    
+
+
+
+
+
+
+
+
+    <dimen name="overlay_panel_height">300dp</dimen>
+    <dimen name="overlay_corner_radius">6dp</dimen>
+    <dimen name="card_corner_radius">4dp</dimen>
+    <dimen name="input_corner_radius">4dp</dimen>
+    <dimen name="btn_corner_radius">4dp</dimen>
+    <dimen name="bubble_size">58dp</dimen>
+</resources>
